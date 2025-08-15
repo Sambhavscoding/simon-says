@@ -1,0 +1,56 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.box1{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+    border-radius: 10px;
+    border: 10px solid black;
+    margin-bottom: 10px;
+}
+.box2{
+    height: 100px;
+    width: 100px;
+    background-color: green;
+    border-radius: 10px;
+    border: 10px solid black;
+    margin-bottom: 10px;
+}
+.box3{
+    height: 100px;
+    width: 100px;
+    background-color: blue;
+    border-radius: 10px;
+    border: 10px solid black;
+    margin-bottom: 10px;
+}
+.box4{
+    height: 100px;
+    width: 100px;
+    background-color: yellow;
+    border-radius: 10px;
+    border: 10px solid black;
+    margin-bottom: 10px;
+}
+
+.boxes{
+    align-self: center;
+    width: 300px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.flash{
+    background-color: white;
+}
+
+.userflash{
+    background-color: pink;
+}
